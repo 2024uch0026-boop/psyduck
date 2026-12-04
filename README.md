@@ -1,2 +1,3 @@
 # psyduck
-thid id to learn git and githu
+this is to learn git and github
+
